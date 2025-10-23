@@ -1,0 +1,59 @@
+    /*
+    Flaticon icon font: Flaticon
+    Creation date: 23/08/2017 08:02
+    */
+
+    @font-face {
+  font-family: "Flaticon";
+  src: url("./Flaticon.eot");
+  src: url("./Flaticon.eot?#iefix") format("embedded-opentype"),
+       url("./Flaticon.woff") format("woff"),
+       url("./Flaticon.ttf") format("truetype"),
+       url("./Flaticon.svg#Flaticon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  @font-face {
+    font-family: "Flaticon";
+    src: url("./Flaticon.svg#Flaticon") format("svg");
+  }
+}
+
+    .fi:before{
+        display: inline-block;
+  font-family: "Flaticon";
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  line-height: 1;
+  text-decoration: inherit;
+  text-rendering: optimizeLegibility;
+  text-transform: none;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  font-smoothing: antialiased;
+    }
+
+    .flaticon-note:before { content: "\f100"; }
+.flaticon-phone-call:before { content: "\f101"; }
+.flaticon-signs:before { content: "\f102"; }
+.flaticon-sun:before { content: "\f103"; }
+.flaticon-raindrop:before { content: "\f104"; }
+.flaticon-wrench:before { content: "\f105"; }
+.flaticon-nuclear:before { content: "\f106"; }
+.flaticon-wind-engine:before { content: "\f107"; }
+.flaticon-recycling:before { content: "\f108"; }
+.flaticon-solar-panel:before { content: "\f109"; }
+    
+    $font-Flaticon-note: "\f100";
+    $font-Flaticon-phone-call: "\f101";
+    $font-Flaticon-signs: "\f102";
+    $font-Flaticon-sun: "\f103";
+    $font-Flaticon-raindrop: "\f104";
+    $font-Flaticon-wrench: "\f105";
+    $font-Flaticon-nuclear: "\f106";
+    $font-Flaticon-wind-engine: "\f107";
+    $font-Flaticon-recycling: "\f108";
+    $font-Flaticon-solar-panel: "\f109";
